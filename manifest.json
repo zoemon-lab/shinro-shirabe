@@ -1,0 +1,27 @@
+{
+  "name": "シンロシラベ｜職業・高校の調べ学習シート",
+  "short_name": "シンロシラベ",
+  "description": "自分を知る：好きなこと・得意なこと・大事にしたいこと（人の役に立つ・ものを作る・安定・自由…）をえらぶ。職業を調べる：仕事の内容／1日の流れ／必要な資格・学び／なるまでの道（中学→高校→…）／やりがい・大変なこと／自分に向いていると思うとこ",
+  "id": "/shinro-shirabe/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
